@@ -1,0 +1,40 @@
+{
+  "app": {
+    "title": "Каталог + заявки",
+    "route_prefix": "",
+    "ui_preset": 1,
+    "admin_login": "admin",
+    "admin_password": "admin2025",
+    "payments": ["Наличные", "Банковская карта", "Безналичный расчет"]
+  },
+  "entities": {
+    "catalog": {
+      "name": "Furniture",
+      "table": "furnitures",
+      "fields": [
+        { "name": "title", "type": "string" },
+        { "name": "price", "type": "integer" }
+      ],
+      "seed": [
+        { "title": "Табурет", "price": 500 },
+        { "title": "Стул", "price": 1500 },
+        { "title": "Кресло", "price": 3000 },
+        { "title": "Диван", "price": 10000 }
+      ]
+    },
+    "status": null,
+    "order": {
+      "name": "Order",
+      "table": "orders",
+      "fields": [
+        { "name": "date", "type": "date" },
+        { "name": "time", "type": "time" },
+        { "name": "payment", "type": "string" },
+        { "name": "count", "type": "integer" },
+
+        { "name": "furniture_id", "type": "foreignId", "references": "furnitures" },
+        { "name": "user_id", "type": "foreignId", "references": "users" }
+      ]
+    }
+  }
+}

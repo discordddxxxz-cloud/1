@@ -1,0 +1,22 @@
+{
+    "files": [
+        "config\/exam.php",
+        "database\/seeders\/Exam\/AdminSeeder.php",
+        "database\/seeders\/Exam\/CatalogSeeder.php",
+        "database\/migrations\/2026_02_05_222622_01_create_furnitures_table.php",
+        "database\/migrations\/2026_02_05_222622_02_create_orders_table.php",
+        "app\/Models\/Order.php",
+        "app\/Models\/Furniture.php",
+        "app\/Http\/Controllers\/Exam\/OrderController.php",
+        "app\/Http\/Controllers\/Exam\/AdminController.php",
+        "app\/View\/Components\/ExamLayout.php",
+        "resources\/views\/exam\/layouts\/p0.blade.php",
+        "resources\/views\/exam\/layouts\/p1.blade.php",
+        "resources\/views\/exam\/layouts\/p2.blade.php",
+        "resources\/views\/exam\/layouts\/p3.blade.php",
+        "resources\/views\/exam\/home.blade.php",
+        "resources\/views\/exam\/order\/create.blade.php",
+        "resources\/views\/exam\/dashboard.blade.php",
+        "resources\/views\/exam\/admin\/index.blade.php"
+    ]
+}
